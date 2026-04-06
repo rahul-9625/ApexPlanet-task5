@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ORION – Creative Digital Studio</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div id="progress"></div>
+
+<header class="navbar">
+  <div class="logo">ORION</div>
+  <nav>
+    <a href="#work">Work</a>
+    <a href="#pricing">Pricing</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <button id="themeToggle">☾</button>
+</header>
+
+<section class="hero">
+  <div class="hero-content">
+    <h1>Designing Experiences That Feel Effortless.</h1>
+    <p>We build high-performance, modern web applications with premium UI & flawless interactions.</p>
+    <button class="primary-btn">View Our Work</button>
+  </div>
+</section>
+
+<section id="work" class="section reveal">
+  <h2>Selected Work</h2>
+  <div class="grid">
+    <div class="card">Fintech Dashboard</div>
+    <div class="card">AI SaaS Platform</div>
+    <div class="card">E‑commerce Redesign</div>
+  </div>
+</section>
+
+<section id="pricing" class="section reveal">
+  <h2>Pricing</h2>
+  <div class="pricing-grid">
+    <div class="pricing-card">
+      <h3>Starter</h3>
+      <p>$999</p>
+      <button>Choose Plan</button>
+    </div>
+    <div class="pricing-card featured">
+      <h3>Professional</h3>
+      <p>$2499</p>
+      <button>Choose Plan</button>
+    </div>
+    <div class="pricing-card">
+      <h3>Enterprise</h3>
+      <p>$4999</p>
+      <button>Choose Plan</button>
+    </div>
+  </div>
+</section>
+
+<section id="about" class="section reveal">
+  <h2>About Us</h2>
+  <div class="stats">
+    <div><h3 class="counter" data-target="120">0</h3><p>Projects</p></div>
+    <div><h3 class="counter" data-target="75">0</h3><p>Clients</p></div>
+    <div><h3 class="counter" data-target="6">0</h3><p>Years</p></div>
+  </div>
+</section>
+
+<section id="contact" class="section reveal">
+  <h2>Contact</h2>
+  <form id="contactForm">
+    <input type="text" placeholder="Full Name" required>
+    <input type="email" placeholder="Email Address" required>
+    <textarea placeholder="Tell us about your project" required></textarea>
+    <button type="submit">Send Message</button>
+  </form>
+</section>
+
+<footer>
+  © 2026 ORION Studio. Crafted with precision.
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
